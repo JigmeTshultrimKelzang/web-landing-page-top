@@ -10,9 +10,14 @@ body {
 .intro {
     display: flex;
     background-color: #4D2A00;
-    padding: 10px 150px;
-    align-items: center;
+    align-items: top;
     justify-content: space-between;
+}
+
+.header,
+.intro {
+    padding-left: 300px;
+    padding-right: 300px;
 }
 
 .header .logo{
@@ -22,7 +27,8 @@ body {
 }
 
 .intro {
-    padding: 50px 150px 100px 150px;
+    padding-bottom: 100px;
+    padding-top: 100px;
     gap: 50px;
 }
 
