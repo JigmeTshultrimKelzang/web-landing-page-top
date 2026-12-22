@@ -1,5 +1,5 @@
 * {
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Roboto;
 }
 
 body {
@@ -10,14 +10,22 @@ body {
 .intro {
     display: flex;
     background-color: #4D2A00;
-    align-items: top;
     justify-content: space-between;
 }
 
 .header,
-.intro {
+.intro,
+.favourites {
     padding-left: 300px;
     padding-right: 300px;
+}
+
+.subtext {
+    font-size: 24px;
+}
+
+.header {
+    padding-top: 30px;
 }
 
 .header .logo{
@@ -43,7 +51,6 @@ body {
 }
 
 .intro .subtext {
-    font-size: 24px;
     color: #CC6F00;
 }
 
@@ -58,6 +65,68 @@ body {
     height: 100%;
     object-fit:cover;
     object-position:top;
+}
+
+.favourites {
+    background-color: #F9E6A8;
+    padding-top: 50px;
+    padding-bottom: 75px;
+    display: flex;
+    align-items: center;
+    flex-flow: column;
+    gap: 20px;
+}
+
+.favourites .title {
+    font-size: 46px;
+    font-weight: bold;
+    color: #4D2A00
+}
+
+.favourites .boxes {
+    display: flex;
+    gap: 60px;
+}
+
+.favourites .box {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.favourites .image {
+    border: 5px solid #F2A900;
+    border-radius: 10px;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.favourites img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.favourites .espresso img {
+    width: 120%;
+    height: 120%;
+    object-position: -25px 80%;
+}
+
+.favourites .latte img {
+    object-position: 60%;
+}
+
+.favourites .cappuccino img {
+    height: 150%;
+    width: 150%;
+    object-position: -60px -120px;
+}
+
+.favourites .subtext {
+    color: #4D2A00
 }
 
 li a {
