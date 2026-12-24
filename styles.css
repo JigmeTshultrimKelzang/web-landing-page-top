@@ -15,7 +15,8 @@ body {
 
 .header,
 .intro,
-.favourites {
+.favourites,
+.quote {
     padding-left: 300px;
     padding-right: 300px;
 }
@@ -23,6 +24,8 @@ body {
 .subtext {
     font-size: 24px;
 }
+
+
 
 .header {
     padding-top: 30px;
@@ -83,6 +86,10 @@ body {
     color: #4D2A00
 }
 
+.favourites .subtext {
+    color: #4D2A00;
+}
+
 .favourites .boxes {
     display: flex;
     gap: 60px;
@@ -125,8 +132,26 @@ body {
     object-position: -60px -120px;
 }
 
-.favourites .subtext {
-    color: #4D2A00
+.quote {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #4D2A00;
+    gap: 20px;
+}
+
+.quote .text {
+    color: black;
+    color: #CC6F00;
+    font-size: 50px;
+}
+
+.quote .author {
+    text-align: right;
+    font-size: 24px;
+    color: #CC6F00;
 }
 
 li a {
