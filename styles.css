@@ -26,7 +26,7 @@ body {
     font-size: 24px;
 }
 
-.sign-up button{
+button.sign-up{
     background-color:#F2A900;
     color:#F9E6A8;
     border-radius: 10px;
