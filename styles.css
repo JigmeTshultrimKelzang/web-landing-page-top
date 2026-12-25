@@ -16,7 +16,8 @@ body {
 .header,
 .intro,
 .favourites,
-.quote {
+.quote,
+.sign-up-section {
     padding-left: 300px;
     padding-right: 300px;
 }
@@ -162,6 +163,31 @@ body {
     text-align: right;
     font-size: 24px;
     color: #CC6F00;
+}
+
+.sign-up-section {
+    background-color: #F9E6A8;
+    padding-top: 130px;
+    padding-bottom: 130px;
+}
+
+.sign-up-section .box {
+    background-color:#F2A900;
+    padding: 50px 150px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.sign-up-section h1 {
+    color:#CC6F00;
+    margin: 0px;
+}
+
+.sign-up-section .subtext {
+    color:#4D2A00;
+    margin: 0px;
 }
 
 li a {
