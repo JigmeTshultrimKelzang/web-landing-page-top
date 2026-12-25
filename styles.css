@@ -190,6 +190,10 @@ button.sign-up{
     margin: 0px;
 }
 
+.sign-up-section .sign-up {
+    border:#F9E6A8 4px solid;
+}
+
 li a {
     font-size: 24px;
     color: #F9E6A8;
