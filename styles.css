@@ -46,6 +46,19 @@ button.sign-up{
     font-weight: 900;
 }
 
+
+.header li a {
+    font-size: 24px;
+    color: #F9E6A8;
+}
+
+.header ul {
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    gap: 15px;
+}
+
 .intro {
     display: flex;
     padding-bottom: 100px;
@@ -206,14 +219,3 @@ button.sign-up{
     color: #F9E6A8;
 }
 
-li a {
-    font-size: 24px;
-    color: #F9E6A8;
-}
-
-ul {
-    list-style: none;
-    padding: 0px;
-    display: flex;
-    gap: 15px;
-}
