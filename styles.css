@@ -194,6 +194,18 @@ button.sign-up{
     border:#F9E6A8 4px solid;
 }
 
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #4D2A00;
+    padding: 40px;
+}
+
+.footer p {
+    margin: 0px;
+    color: #F9E6A8;
+}
+
 li a {
     font-size: 24px;
     color: #F9E6A8;
